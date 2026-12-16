@@ -52,7 +52,7 @@ def build():
     j4 = j4 - bolt_cuts(5, 0, G.OFF[5][2])
     P['j4'] = j4
     # J5: tongue (+ spacer boss to fill +y gap), socket on top for flange shaft
-    j5 = L['J5'] + cyl_y(CLEVIS[5]['t'][1] - 0.5, CLEVIS[5]['g'][1] - 0.25, 6.0)
+    j5 = L['J5'] + cyl_y(CLEVIS[5]['t'][1] - 0.5, 10.35, 6.0)   # J4 inner face at y=10.6 next to its Ø16 pocket
     j5 = j5 - cyl_y(-30, 30, 1.7, 0, 0)
     ztop = G.OFF[6][2] - 3.0     # J5 top face (z=25)
     j5 = j5 - socket_cut(ROLL[6], x_out=14).mirror([0, 0, 1]).translate([0, 0, ztop])

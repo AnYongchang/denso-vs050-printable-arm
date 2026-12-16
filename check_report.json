@@ -62,10 +62,10 @@
  "j5": {
   "file": "08_J5_wrist.stl",
   "watertight": true,
-  "volume_cm3": 25.3,
+  "volume_cm3": 24.8,
   "size_mm": [
    34.8,
-   28.7,
+   26.0,
    45.0
   ],
   "fits_256mm_bed": true,
