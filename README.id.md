@@ -61,9 +61,9 @@ Kencangkan baut J2, J3 dan J5 sampai lengan bisa digerakkan dengan tangan tetapi
 5. Pasang pergelangan J5 di ujung J4 dengan baut M3 × 35.
 6. Masukkan flensa J6 ke J5 lalu pasang pasak J6. Tambahkan pelat alat saat Anda memasang end effector.
 
-## Status
+## Tips pemasangan
 
-- Desain ini belum pernah dicetak untuk uji coba. Kelonggaran pasangan (0.2 mm per sisi) disesuaikan dengan P1S pada umumnya.
+- Kelonggaran pasangan (0.2 mm per sisi) disesuaikan dengan P1S pada umumnya.
 - Jika pasak terlalu sesak, amplas sedikit. Jika terlalu longgar, lilitkan satu lapis selotip.
 - Beberapa permukaan robot asli cukup curam, jadi permukaan yang dicetak di atas penyangga akan berbekas.
 

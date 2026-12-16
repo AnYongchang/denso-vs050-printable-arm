@@ -61,9 +61,9 @@ J2, J3 ve J5 cıvatalarını kol elle hareket edecek ama pozisyonunu koruyacak k
 5. J5 bileği M3 × 35 cıvatayla J4’ün ucuna takın.
 6. J6 flanşı J5’e takın ve J6 kamayı sokun. Uç efektör takacağınız zaman takım plakasını ekleyin.
 
-## Durum
+## Geçme ipuçları
 
-- Bu tasarım henüz deneme baskısı yapılmadı. Geçme boşlukları (taraf başına 0.2 mm) tipik bir P1S’e göre ayarlandı.
+- Geçme boşlukları (taraf başına 0.2 mm) tipik bir P1S’e göre ayarlandı.
 - Kama çok sıkıysa zımparalayın. Gevşekse bir kat bant sarın.
 - Gerçek kolun bazı yüzeyleri dik olduğundan desteğe değen yüzeylerde iz kalır.
 

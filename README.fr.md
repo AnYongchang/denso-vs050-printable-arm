@@ -61,9 +61,9 @@ Serrez les vis de J2, J3 et J5 jusqu’à ce que le bras bouge à la main mais g
 5. Montez le poignet J5 au bout de J4 avec la vis M3 × 35.
 6. Insérez la bride J6 dans J5, puis la clavette J6. Ajoutez la plaque outil quand vous montez un effecteur.
 
-## État
+## Conseils d’ajustement
 
-- Ce modèle n’a pas encore été imprimé pour test. Les jeux d’ajustement (0.2 mm par côté) sont prévus pour une P1S classique.
+- Les jeux d’ajustement (0.2 mm par côté) sont prévus pour une P1S classique.
 - Si une clavette est trop serrée, poncez-la. Si elle est trop lâche, ajoutez une couche de ruban adhésif.
 - Certaines surfaces du vrai robot sont très inclinées : les faces imprimées sur supports garderont des traces.
 

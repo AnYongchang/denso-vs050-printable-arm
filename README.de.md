@@ -61,9 +61,9 @@ Zieh die Schrauben an J2, J3 und J5 so fest, dass sich der Arm von Hand bewegen 
 5. Setze das J5-Handgelenk mit der Schraube M3 × 35 an das Ende von J4.
 6. Setze den J6-Flansch in J5 und stecke den J6-Keil ein. Die Werkzeugplatte kommt dazu, wenn du einen Endeffektor anbaust.
 
-## Stand
+## Tipps zur Passung
 
-- Dieses Modell wurde noch nicht zur Probe gedruckt. Das Spiel der Passungen (0.2 mm pro Seite) ist auf einen üblichen P1S ausgelegt.
+- Das Spiel der Passungen (0.2 mm pro Seite) ist auf einen üblichen P1S ausgelegt.
 - Ist ein Keil zu stramm, schleif ihn ab. Ist er zu locker, wickle eine Lage Klebeband darum.
 - Manche Flächen des echten Arms sind steil, deshalb zeigen Flächen auf Stützen Spuren.
 

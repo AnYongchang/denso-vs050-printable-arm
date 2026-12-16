@@ -61,9 +61,9 @@ Tighten the J2, J3 and J5 bolts until the arm moves by hand but holds its pose.
 5. Fit the J5 wrist into the end of J4 with the M3 × 35 bolt.
 6. Put the J6 flange into J5 and insert the J6 key. Add the tool plate when you attach an end effector.
 
-## Status
+## Fit tips
 
-- This design has not been test-printed yet. Fit clearances (0.2 mm per side) are set for a typical P1S.
+- Fit clearances (0.2 mm per side) are set for a typical P1S.
 - If a key is too tight, sand it. If it is too loose, add a layer of tape.
 - Some surfaces of the real arm are steep, so faces printed on supports will show marks.
 

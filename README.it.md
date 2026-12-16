@@ -61,9 +61,9 @@ Stringi le viti di J2, J3 e J5 finché il braccio si muove a mano ma resta in po
 5. Monta il polso J5 all’estremità di J4 con la vite M3 × 35.
 6. Inserisci la flangia J6 in J5 e poi la chiavetta J6. Aggiungi la piastra utensile quando monti un effettore.
 
-## Stato
+## Consigli per l’accoppiamento
 
-- Questo modello non è ancora stato stampato di prova. I giochi di accoppiamento (0.2 mm per lato) sono pensati per una P1S tipica.
+- I giochi di accoppiamento (0.2 mm per lato) sono pensati per una P1S tipica.
 - Se una chiavetta è troppo stretta, carteggiala. Se è lenta, aggiungi uno strato di nastro.
 - Alcune superfici del robot vero sono molto inclinate, quindi le facce stampate sui supporti avranno dei segni.
 

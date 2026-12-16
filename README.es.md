@@ -61,9 +61,9 @@ Aprieta los tornillos de J2, J3 y J5 hasta que el brazo se mueva con la mano per
 5. Monta la muñeca J5 en el extremo de J4 con el tornillo M3 × 35.
 6. Mete la brida J6 en J5 y coloca la chaveta J6. Añade la placa de herramienta cuando montes un efector final.
 
-## Estado
+## Consejos de ajuste
 
-- Este diseño aún no se ha impreso de prueba. Las holguras de ajuste (0.2 mm por lado) están pensadas para una P1S normal.
+- Las holguras de ajuste (0.2 mm por lado) están pensadas para una P1S normal.
 - Si una chaveta entra muy justa, líjala. Si queda floja, añade una capa de cinta.
 - Algunas superficies del robot real son muy inclinadas, así que las caras impresas sobre soportes tendrán marcas.
 

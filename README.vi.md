@@ -61,9 +61,9 @@ Siết bu lông J2, J3 và J5 đến khi tay bẻ được nhưng buông ra vẫ
 5. Lắp cổ tay J5 vào đầu J4 bằng bu lông M3 × 35.
 6. Lắp mặt bích J6 vào J5 và cắm chốt khóa J6. Thêm tấm gá khi bạn lắp đầu công tác.
 
-## Tình trạng
+## Mẹo lắp ghép
 
-- Thiết kế này chưa được in thử. Khe hở lắp ghép (0.2 mm mỗi bên) được đặt theo độ chính xác thông thường của P1S.
+- Khe hở lắp ghép (0.2 mm mỗi bên) được đặt theo độ chính xác thông thường của P1S.
 - Nếu chốt khóa quá chặt, hãy chà nhám. Nếu quá lỏng, quấn thêm một lớp băng dính.
 - Một số mặt của robot thật khá dốc, nên các mặt in trên đỡ sẽ để lại vết.
 

@@ -61,9 +61,9 @@ Aperte os parafusos de J2, J3 e J5 até o braço se mover com a mão mas manter 
 5. Encaixe o punho J5 na ponta de J4 com o parafuso M3 × 35.
 6. Coloque o flange J6 em J5 e insira a chaveta J6. Adicione a placa de ferramenta quando for montar um efetuador.
 
-## Situação
+## Dicas de encaixe
 
-- Este modelo ainda não foi impresso para teste. As folgas de encaixe (0.2 mm por lado) foram pensadas para uma P1S comum.
+- As folgas de encaixe (0.2 mm por lado) foram pensadas para uma P1S comum.
 - Se uma chaveta estiver muito justa, lixe. Se estiver folgada, passe uma camada de fita.
 - Algumas superfícies do robô real são bem inclinadas, então as faces impressas sobre suportes vão ficar marcadas.
 
