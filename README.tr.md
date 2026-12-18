@@ -8,6 +8,8 @@ DENSO VS-050 altı eksenli robot kolunun hareketli eklemli, 3D baskı için yap�
 
 [Daha fazla önizleme görseli](preview/)
 
+**Küçük sürüm:** Yüzeyleri pürüzsüz 1:4 model [`mini_1to4/`](mini_1to4/) klasöründe. Flanş aşağıdayken 167 mm yüksekliğinde, yaklaşık dörtte bir malzeme kullanır, tek baskı tablasına sığar ve resimli bir montaj kılavuzu içerir.
+
 ## Özellikler
 
 - DENSO VS-050’nin 1:2.5 ölçeği, şekiller resmi VS-050 modellerinden alındı

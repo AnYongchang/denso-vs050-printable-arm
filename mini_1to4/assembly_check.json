@@ -1,0 +1,66 @@
+{
+ "J1": true,
+ "J4": true,
+ "J6": true,
+ "key_j1": true,
+ "key_j4": true,
+ "key_j6": true,
+ "J2": [
+  0,
+  0
+ ],
+ "J3": [
+  0,
+  15
+ ],
+ "J5": [
+  0,
+  0
+ ],
+ "bolt_hits": {
+  "2": [],
+  "3": [],
+  "5": []
+ },
+ "bolt_insert_worst_overlap": {
+  "2": 0,
+  "3": 0,
+  "5": 0
+ },
+ "bolts": {
+  "2": {
+   "bolt": "M3x40",
+   "head_top": -20.5,
+   "outer_minus": -24.69,
+   "nut": [
+    15.51,
+    19.51
+   ],
+   "tip": 22.5,
+   "outer_plus": 23.28,
+   "floor": 3.59
+  },
+  "3": {
+   "bolt": "M3x35",
+   "head_top": -19.0,
+   "outer_minus": -20.0,
+   "nut": [
+    13.16,
+    17.16
+   ],
+   "tip": 19.0,
+   "outer_plus": 19.84,
+   "floor": 4.91
+  },
+  "5": {
+   "bolt": "M2x16",
+   "seat": 4.17,
+   "nut": [
+    -11.34,
+    -8.34
+   ],
+   "tip": -11.83,
+   "outer_minus": -11.25
+  }
+ }
+}

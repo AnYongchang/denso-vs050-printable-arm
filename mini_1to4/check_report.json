@@ -1,0 +1,227 @@
+{
+ "base": {
+  "file": "01_base.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 103.63,
+  "size_mm": [
+   69.4,
+   43.0,
+   54.5
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 1548.0,
+  "overhang_mm2": 665.0,
+  "faces": 106606
+ },
+ "j1": {
+  "file": "02_J1_turret.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 38.71,
+  "size_mm": [
+   43.5,
+   48.0,
+   56.8
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 142.0,
+  "overhang_mm2": 1688.0,
+  "faces": 107742
+ },
+ "j2": {
+  "file": "04_J2_upper_arm.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 51.71,
+  "size_mm": [
+   35.9,
+   91.0,
+   39.8
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 302.0,
+  "overhang_mm2": 2492.0,
+  "faces": 113822
+ },
+ "j3": {
+  "file": "05_J3_elbow.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 22.79,
+  "size_mm": [
+   26.5,
+   24.8,
+   52.5
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 61.0,
+  "overhang_mm2": 347.0,
+  "faces": 105050
+ },
+ "j4": {
+  "file": "06_J4_forearm.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 13.55,
+  "size_mm": [
+   25.4,
+   25.8,
+   45.2
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 99.0,
+  "overhang_mm2": 453.0,
+  "faces": 108098
+ },
+ "j5": {
+  "file": "08_J5_wrist.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 5.78,
+  "size_mm": [
+   21.5,
+   15.9,
+   28.0
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 62.0,
+  "overhang_mm2": 199.0,
+  "faces": 67708
+ },
+ "j6_flange": {
+  "file": "09_J6_flange.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.55,
+  "size_mm": [
+   13.0,
+   13.0,
+   10.0
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 99.0,
+  "overhang_mm2": 18.0,
+  "faces": 4428
+ },
+ "adapter": {
+  "file": "11_tool_plate_optional.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 1.36,
+  "size_mm": [
+   26.0,
+   26.0,
+   4.6
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 401.0,
+  "overhang_mm2": 40.0,
+  "faces": 9276
+ },
+ "key_j1": {
+  "file": "03_J1_key.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.78,
+  "size_mm": [
+   31.3,
+   17.0,
+   1.9
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 408.0,
+  "overhang_mm2": 0.0,
+  "faces": 328
+ },
+ "key_j4": {
+  "file": "07_J4_key.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.35,
+  "size_mm": [
+   20.9,
+   13.0,
+   1.7
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 203.0,
+  "overhang_mm2": 0.0,
+  "faces": 336
+ },
+ "key_j6": {
+  "file": "10_J6_key.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.13,
+  "size_mm": [
+   13.8,
+   8.4,
+   1.5
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 90.0,
+  "overhang_mm2": 0.0,
+  "faces": 336
+ },
+ "cap10": {
+  "file": "12_hole_cap_10mm_optional_x2.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.15,
+  "size_mm": [
+   9.8,
+   9.8,
+   2.0
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 76.0,
+  "overhang_mm2": 0.0,
+  "faces": 572
+ },
+ "cap875": {
+  "file": "13_hole_cap_8.75mm_optional_x2.stl",
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.11,
+  "size_mm": [
+   8.6,
+   8.6,
+   2.0
+  ],
+  "fits_P1S": true,
+  "bed_contact_mm2": 58.0,
+  "overhang_mm2": 0.0,
+  "faces": 572
+ },
+ "plate_extent_mm": [
+  238.6,
+  131.0,
+  56.8
+ ],
+ "assembly_zero": [
+  [
+   -47.8,
+   -24.6,
+   0.1
+  ],
+  [
+   21.7,
+   23.4,
+   231.4
+  ]
+ ],
+ "assembly_home_flange_down": [
+  [
+   -47.8,
+   -24.6,
+   0.1
+  ],
+  [
+   75.0,
+   23.4,
+   166.8
+  ]
+ ],
+ "total_volume_cm3": 238.0
+}

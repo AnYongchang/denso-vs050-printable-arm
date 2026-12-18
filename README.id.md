@@ -8,6 +8,8 @@ Model skala 1:2.5 dari lengan robot enam sumbu DENSO VS-050 dengan sendi yang bi
 
 [Gambar pratinjau lainnya](preview/)
 
+**Versi kecil:** model skala 1:4 dengan permukaan halus ada di [`mini_1to4/`](mini_1to4/). Tingginya 167 mm dengan flensa menghadap ke bawah, memakai sekitar seperempat plastik, muat di satu pelat cetak, dan dilengkapi panduan perakitan bergambar.
+
 ## Spesifikasi
 
 - Skala 1:2.5 dari DENSO VS-050, bentuk diambil dari model resmi VS-050

@@ -8,6 +8,8 @@ Modelo a escala 1:2.5 del brazo robótico de seis ejes DENSO VS-050, con articul
 
 [Más imágenes de vista previa](preview/)
 
+**Versión pequeña:** en [`mini_1to4/`](mini_1to4/) hay un modelo 1:4 con superficies suaves. Mide 167 mm de alto con la brida hacia abajo, usa una cuarta parte del plástico, cabe en una sola placa de impresión e incluye una guía de montaje ilustrada.
+
 ## Características
 
 - Escala 1:2.5 del DENSO VS-050, con formas tomadas de los modelos oficiales del VS-050

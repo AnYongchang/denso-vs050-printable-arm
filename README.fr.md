@@ -8,6 +8,8 @@ Une maquette au 1:2.5 du bras robotique six axes DENSO VS-050, avec des articula
 
 [Plus d’images d’aperçu](preview/)
 
+**Version réduite :** un modèle 1:4 aux surfaces lisses se trouve dans [`mini_1to4/`](mini_1to4/). Il mesure 167 mm bride vers le bas, utilise environ un quart du plastique, tient sur un seul plateau et s’accompagne d’un guide de montage illustré.
+
 ## Caractéristiques
 
 - Échelle 1:2.5 du DENSO VS-050, formes tirées des modèles officiels du VS-050

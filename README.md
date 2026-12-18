@@ -8,6 +8,8 @@ A 1:2.5 scale model of the DENSO VS-050 six-axis robot arm with movable joints, 
 
 [More preview images](preview/)
 
+**Smaller version:** a 1:4 model with smooth surfaces is in [`mini_1to4/`](mini_1to4/). It stands 167 mm tall with the flange down, uses about a quarter of the plastic, fits on one print plate, and comes with an illustrated assembly guide.
+
 ## Specs
 
 - Scale 1:2.5 of the DENSO VS-050, with shapes taken from the official VS-050 meshes

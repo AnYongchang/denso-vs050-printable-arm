@@ -8,6 +8,8 @@ Ein Modell des Sechsachs-Roboterarms DENSO VS-050 im Maßstab 1:2.5 mit beweglic
 
 [Weitere Vorschaubilder](preview/)
 
+**Kleine Version:** Ein 1:4-Modell mit glatten Oberflächen liegt in [`mini_1to4/`](mini_1to4/). Es ist mit Flansch nach unten 167 mm hoch, braucht etwa ein Viertel des Materials, passt auf eine Druckplatte und hat eine bebilderte Montageanleitung.
+
 ## Eckdaten
 
 - Maßstab 1:2.5 des DENSO VS-050, Formen aus den offiziellen VS-050-Modellen

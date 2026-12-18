@@ -8,6 +8,8 @@ Mô hình tỉ lệ 1:2.5 của cánh tay robot sáu trục DENSO VS-050, có kh
 
 [Thêm ảnh xem trước](preview/)
 
+**Bản nhỏ:** mô hình tỉ lệ 1:4 với bề mặt mịn nằm trong [`mini_1to4/`](mini_1to4/). Cao 167 mm khi mặt bích hướng xuống, tốn khoảng một phần tư lượng nhựa, vừa một bàn in và có hướng dẫn lắp ráp kèm hình.
+
 ## Thông số
 
 - Tỉ lệ 1:2.5 của DENSO VS-050, hình dạng lấy từ mô hình VS-050 chính thức

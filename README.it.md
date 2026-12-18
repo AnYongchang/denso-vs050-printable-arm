@@ -8,6 +8,8 @@ Un modello in scala 1:2.5 del braccio robotico a sei assi DENSO VS-050, con giun
 
 [Altre immagini di anteprima](preview/)
 
+**Versione piccola:** un modello 1:4 con superfici lisce si trova in [`mini_1to4/`](mini_1to4/). È alto 167 mm con la flangia verso il basso, usa circa un quarto della plastica, sta su un solo piatto di stampa e ha una guida di montaggio illustrata.
+
 ## Caratteristiche
 
 - Scala 1:2.5 del DENSO VS-050, con forme prese dai modelli ufficiali del VS-050
