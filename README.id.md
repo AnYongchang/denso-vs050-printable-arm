@@ -2,6 +2,10 @@
 
 # Lengan Robot Meja DENSO VS-050 untuk Dicetak 3D
 
+<img src="preview/printed_1to4.jpg" alt="Sudah dicetak dan dirakit: versi 1:4" width="380">
+
+Sudah dicetak dan dirakit: versi 1:4 · [berkas versi 1:4](mini_1to4/)
+
 Model skala 1:2.5 dari lengan robot enam sumbu DENSO VS-050 dengan sendi yang bisa digerakkan, dibuat untuk cetak 3D. Bentuk tiap ruas diambil dari model 3D resmi VS-050, jadi tampilannya sama dengan robot aslinya.
 
 ![VS-050 asli (kiri) dan model yang bisa dicetak (kanan)](preview/compare_home_flange_down.png)

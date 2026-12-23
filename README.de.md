@@ -2,6 +2,10 @@
 
 # DENSO VS-050 Roboterarm für den Schreibtisch zum Drucken
 
+<img src="preview/printed_1to4.jpg" alt="Gedruckt und montiert: die 1:4-Version" width="380">
+
+Gedruckt und montiert: die 1:4-Version · [Dateien der 1:4-Version](mini_1to4/)
+
 Ein Modell des Sechsachs-Roboterarms DENSO VS-050 im Maßstab 1:2.5 mit beweglichen Gelenken, gemacht für den 3D-Druck. Die Form der Glieder stammt aus den offiziellen 3D-Modellen des VS-050, deshalb sieht es aus wie der echte Arm.
 
 ![Echter VS-050 (links) und das druckbare Modell (rechts)](preview/compare_home_flange_down.png)

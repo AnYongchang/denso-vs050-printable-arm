@@ -2,6 +2,10 @@
 
 # DENSO VS-050 可打印桌面机械臂
 
+<img src="preview/printed_1to4.jpg" alt="打印组装好的实物：1:4 小号版" width="380">
+
+打印组装好的实物：1:4 小号版 · [1:4 小号版的文件](mini_1to4/README.zh-CN.md)
+
 DENSO VS-050 六轴机械臂的 1:2.5 可动模型，用于 3D 打印。连杆外形取自官方 VS-050 三维模型，所以和真机长得一样。
 
 ![真实 VS-050（左）和打印模型（右）](preview/compare_home_flange_down.png)

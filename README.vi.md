@@ -2,6 +2,10 @@
 
 # Cánh tay robot để bàn DENSO VS-050 để in 3D
 
+<img src="preview/printed_1to4.jpg" alt="Đã in và lắp ráp: bản 1:4" width="380">
+
+Đã in và lắp ráp: bản 1:4 · [tệp của bản 1:4](mini_1to4/)
+
 Mô hình tỉ lệ 1:2.5 của cánh tay robot sáu trục DENSO VS-050, có khớp cử động được, làm để in 3D. Hình dạng các khâu lấy từ mô hình 3D chính thức của VS-050, nên trông giống robot thật.
 
 ![VS-050 thật (trái) và mô hình in được (phải)](preview/compare_home_flange_down.png)

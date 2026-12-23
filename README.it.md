@@ -2,6 +2,10 @@
 
 # Braccio robotico da scrivania DENSO VS-050 da stampare
 
+<img src="preview/printed_1to4.jpg" alt="Stampato e montato: la versione 1:4" width="380">
+
+Stampato e montato: la versione 1:4 · [file della versione 1:4](mini_1to4/)
+
 Un modello in scala 1:2.5 del braccio robotico a sei assi DENSO VS-050, con giunti mobili, pensato per la stampa 3D. La forma dei segmenti viene dai modelli 3D ufficiali del VS-050, quindi somiglia al robot vero.
 
 ![VS-050 reale (a sinistra) e il modello stampabile (a destra)](preview/compare_home_flange_down.png)

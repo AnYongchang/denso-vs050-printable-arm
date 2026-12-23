@@ -2,6 +2,10 @@
 
 # DENSO VS-050 printable desk arm, small smooth version (1:4)
 
+<img src="../preview/printed_1to4.jpg" alt="Printed and assembled" width="380">
+
+Printed and assembled
+
 A smaller, smoother version of the 1:2.5 model in the [repository root](../README.md). Same joints and joint ranges, about a quarter of the plastic, and rounded surfaces instead of the flat facets of the original low-poly meshes.
 
 ![Real VS-050 (left) and the 1:4 model (right)](preview/compare_home_flange_down.png)

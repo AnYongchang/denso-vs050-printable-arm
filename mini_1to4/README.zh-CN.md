@@ -2,6 +2,10 @@
 
 # DENSO VS-050 可打印桌面机械臂：1:4 小号光滑版
 
+<img src="../preview/printed_1to4.jpg" alt="打印组装好的实物" width="380">
+
+打印组装好的实物
+
 这是[仓库根目录](../README.zh-CN.md) 1:2.5 模型的小号版。关节结构和活动范围一样，用料约为原来的 1/4，表面磨圆了，不再是原始低面数模型那种一块块的平面。
 
 ![真实 VS-050（左）和 1:4 模型（右）](preview/compare_home_flange_down.png)

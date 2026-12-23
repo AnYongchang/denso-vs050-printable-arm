@@ -2,6 +2,10 @@
 
 # DENSO VS-050 可列印桌上型機械手臂
 
+<img src="preview/printed_1to4.jpg" alt="列印組裝好的實物：1:4 小號版" width="380">
+
+列印組裝好的實物：1:4 小號版 · [1:4 小號版的檔案](mini_1to4/)
+
 DENSO VS-050 六軸機械手臂的 1:2.5 可動模型，供 3D 列印使用。連桿外形取自官方 VS-050 3D 模型，所以外觀和實機一樣。
 
 ![實際 VS-050（左）與列印模型（右）](preview/compare_home_flange_down.png)

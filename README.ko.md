@@ -2,6 +2,10 @@
 
 # DENSO VS-050 3D 프린팅용 데스크 로봇 팔
 
+<img src="preview/printed_1to4.jpg" alt="출력해서 조립한 실물: 1:4 버전" width="380">
+
+출력해서 조립한 실물: 1:4 버전 · [1:4 버전 파일](mini_1to4/)
+
 DENSO VS-050 6축 로봇 팔의 1:2.5 가동 모델로, 3D 프린팅용으로 만들었습니다. 링크 모양은 공식 VS-050 3D 모델에서 가져와 실제 로봇과 똑같이 생겼습니다.
 
 ![실제 VS-050(왼쪽)과 프린팅 모델(오른쪽)](preview/compare_home_flange_down.png)

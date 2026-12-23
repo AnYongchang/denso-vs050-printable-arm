@@ -2,6 +2,10 @@
 
 # Brazo robótico de escritorio DENSO VS-050 para imprimir
 
+<img src="preview/printed_1to4.jpg" alt="Impreso y montado: la versión 1:4" width="380">
+
+Impreso y montado: la versión 1:4 · [archivos de la versión 1:4](mini_1to4/)
+
 Modelo a escala 1:2.5 del brazo robótico de seis ejes DENSO VS-050, con articulaciones móviles y pensado para impresión 3D. La forma de los eslabones sale de los modelos 3D oficiales del VS-050, así que se ve como el robot real.
 
 ![VS-050 real (izquierda) y el modelo imprimible (derecha)](preview/compare_home_flange_down.png)

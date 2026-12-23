@@ -2,6 +2,10 @@
 
 # DENSO VS-050 Printable Desk Robot Arm
 
+<img src="preview/printed_1to4.jpg" alt="Printed and assembled: the 1:4 version" width="380">
+
+Printed and assembled: the 1:4 version · [1:4 version files](mini_1to4/)
+
 A 1:2.5 scale model of the DENSO VS-050 six-axis robot arm with movable joints, made for 3D printing. The link shapes come from the official VS-050 3D meshes, so it looks like the real arm.
 
 ![Real VS-050 (left) and the printable model (right)](preview/compare_home_flange_down.png)

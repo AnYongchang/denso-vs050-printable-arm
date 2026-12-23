@@ -2,6 +2,10 @@
 
 # Yazdırılabilir DENSO VS-050 Masaüstü Robot Kol
 
+<img src="preview/printed_1to4.jpg" alt="Basılmış ve monte edilmiş: 1:4 sürüm" width="380">
+
+Basılmış ve monte edilmiş: 1:4 sürüm · [1:4 sürümün dosyaları](mini_1to4/)
+
 DENSO VS-050 altı eksenli robot kolunun hareketli eklemli, 3D baskı için yapılmış 1:2.5 ölçekli modeli. Uzuv şekilleri resmi VS-050 3D modellerinden alındı, bu yüzden gerçek kola benziyor.
 
 ![Gerçek VS-050 (solda) ve yazdırılabilir model (sağda)](preview/compare_home_flange_down.png)

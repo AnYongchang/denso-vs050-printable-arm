@@ -2,6 +2,10 @@
 
 # Bras robotique de bureau DENSO VS-050 à imprimer
 
+<img src="preview/printed_1to4.jpg" alt="Imprimé et assemblé : la version 1:4" width="380">
+
+Imprimé et assemblé : la version 1:4 · [fichiers de la version 1:4](mini_1to4/)
+
 Une maquette au 1:2.5 du bras robotique six axes DENSO VS-050, avec des articulations mobiles, conçue pour l’impression 3D. La forme des segments vient des modèles 3D officiels du VS-050 : elle ressemble au vrai robot.
 
 ![VS-050 réel (à gauche) et la maquette imprimable (à droite)](preview/compare_home_flange_down.png)
